@@ -1,0 +1,2 @@
+$env:PRADY_MODEL = "llama3:latest"
+.\.venv\Scripts\python.exe -m streamlit run app.py
